@@ -16,15 +16,15 @@
 * User can edit (UPDATE) their bills/expenses
 * User can remove (DELETE) their bills/expenses
 
-## 4. Transaction History
-* Transaction History record is added (CREATED) when a bill/expense is added/edited/deleted
-* User can see (READ) all transaction records related to them
-
-## 5. Comments
+## 4. Comments
 * User can add (CREATE) comments on individual bills/expenses
 * User can see (READ) all comments on their bills/expenses
 * User can edit (UPDATE) comments on individual their bills/expenses
 * User can remove (DELETE) their comments on individual bills/expenses
+
+## 5. Transaction History
+* Transaction History record is added (CREATED) when a bill/expense is added/edited/deleted
+* User can see (READ) all transaction records related to them
 
 # BONUS
 
