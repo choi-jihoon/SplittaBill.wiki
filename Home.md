@@ -4,7 +4,7 @@ This example will be based off of [SplitWise](https://www.splitwise.com/).
 
 **SplitWise** is a .
 
-## Feature List(MVP)
+## [Feature List(MVP)](https://github.com/choi-jihoon/splitwise-clone-group-proj/wiki/MVP-Features-List)
 List of features needed for the minimum viable product (MVP)
 
 ## User Stories
