@@ -14,6 +14,8 @@
 * User can add (CREATE) bills/expenses
 * User can see (READ) all of their bills/expenses
 * User can edit (UPDATE) their bills/expenses
+  * Settling up will update the bill/expense's balance
+  * A fully paid bill will update the bill's status
 * User can remove (DELETE) their bills/expenses
 
 ## 4. Comments
@@ -29,5 +31,11 @@
 # BONUS
 
 ## 6. Groups
+* User can add (CREATE) a group
+* User can see (READ) a list of their groups
+* User can edit (UPDATE) a group's members/group name
+* User can remove (DELETE) a group from their list of groups
 
 ## 7. Fake Checkout
+
+
