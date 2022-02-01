@@ -71,7 +71,35 @@
   * Upon clicking save, I want that bill/expense to update according to the amount that was settled on all dashboards and transaction histories
     * So that I can settle up my bills
 
-	
+
+### Comments
+
+* As a logged in user, when I click on an expense
+  * I want to see a list of all of the comments under the expense details.
+    * So that I can see a thread of comments regarding the expense
+
+* As a logged in user, when I click on an expense
+  * I want to see an add comment button and input field below the expense details and existing comments.
+    * Upon filling out the comment and clicking the "add comment" button, I want to see my comment populate at the bottom of the comment thread.
+       * So that I can add my own comment to the thread.
+
+* As a logged in user, I want to see an edit button next to comments I've created.
+  * Upon clicking the edit button, I want to see a pre-populated form with the current comment that I can edit and submit,
+    * Upon submitting the edit, I want to see my old comment replaced by my new comment with an indication that it has been edited.
+      * So that I can make changes to my comment.
+
+* As a logged in user, I want to see a delete button next to comments I've created.
+  * Upon clicking the delete button, I want to see a popup asking for confirmation to delete,
+    * Upon confirming the delete, I want to see my comment removed from the comment thread,
+      * So that I can delete my comments.
+
+### Transaction History
+
+* As a logged in user, I want to see an all expenses tab under the dashboard tab on the left sidebar.
+  * Upon clicking the all expenses tab, I want to see a list of my transaction records that are related to my expenses
+    * Each transaction record should detail each payment, including the payment amount and users involved.
+      * So that I can keep track of payments that have been made or need to be settled.
+
 
 
 
