@@ -2,7 +2,7 @@
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
 ## Friends
-* A logged in user may get, add, and delete their friends.
+* A logged in user may get, add, and delete their friends. Any time a friend is added, two rows in the Friends table is created (mutual friendship).
   * `GET /api/users/:userId/friends`
   * `POST /api/users/:userId/friends`
   * `DELETE /api/users/:userId/friends/:friendId`
