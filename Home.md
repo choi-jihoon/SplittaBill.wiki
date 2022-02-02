@@ -8,7 +8,7 @@ This example will be based off of [SplitWise](https://www.splitwise.com/).
 List of features needed for the minimum viable product (MVP)
 
 ## [User Stories](https://github.com/choi-jihoon/SplittaBill/wiki/User-Stories)
-List of user stories for each feature and their respective acceptance criteria
+List of user stories for each feature
 
 ## [Database Schema](https://github.com/choi-jihoon/SplittaBill/wiki/Database-Schema)
 Schema of the SQLAlchemy database
