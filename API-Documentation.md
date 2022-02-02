@@ -11,15 +11,15 @@ This web app uses the following API routes.
 * A logged in user may get, add, edit, and delete their bills.
   * `GET /api/users/:userId/bills`
   * `POST /api/users/:userId/bills`
-  * `PUT /api/users/:userId/bills/:billId`
-  * `DELETE /api/users/:userId/bills/:billId`
+  * `PUT /api/bills/:billId`
+  * `DELETE /api/bills/:billId`
 
 ## Expenses
 * A logged in user may get, edit(make payments toward), and delete an expense. An expense for a specific user is created when a bill is created.
   * `GET /api/users/:userId/expenses`
   * `POST /api/users/:userId/expenses`
-  * `PUT /api/users/:userId/expenses/:expenseId`
-  * `DELETE /api/users/:userId/expenses/:expenseId`
+  * `PUT /api/expenses/:expenseId`
+  * `DELETE /api/expenses/:expenseId`
 
 ## Comments
 * A logged in user may get, add, edit, and delete comments on a bill.
