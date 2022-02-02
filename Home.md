@@ -16,6 +16,6 @@ Schema of the SQLAlchemy database
 ## [API Documentation](https://github.com/choi-jihoon/SplittaBill/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
-## Frontend Routes
+## [Frontend Routes](https://github.com/choi-jihoon/SplittaBill/wiki/Frontend-Routes)
 Routes that return an HTML page that the user can interact with
 
