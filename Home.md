@@ -1,8 +1,8 @@
-# Welcome to the SplitWise-Clone wiki!
+# Welcome to the SplittaBill wiki!
 
 This example will be based off of [SplitWise](https://www.splitwise.com/).
 
-**SplitWise-Clone** is an app that keeps track of your expenses between your friends.
+**SplittaBill** is an app that keeps track of your expenses between your friends.
 
 ## [Feature List(MVP)](https://github.com/choi-jihoon/splitwise-clone-group-proj/wiki/MVP-Features-List)
 List of features needed for the minimum viable product (MVP)
@@ -10,7 +10,7 @@ List of features needed for the minimum viable product (MVP)
 ## [User Stories](https://github.com/choi-jihoon/splitwise-clone-group-proj/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
-## Database Schema
+## [Database Schema](https://github.com/choi-jihoon/splitwise-clone-group-proj/wiki/Database-Schema)
 Schema of the SQLAlchemy database
 
 ## API Documentation
