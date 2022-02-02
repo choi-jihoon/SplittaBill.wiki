@@ -19,3 +19,4 @@ API routes that return JSON and that will be used by the frontend routes for acc
 ## [Frontend Routes](https://github.com/choi-jihoon/SplittaBill/wiki/Frontend-Routes)
 Routes that return an HTML page that the user can interact with
 
+## [Redux Store State](https://github.com/choi-jihoon/SplittaBill/wiki/Redux-Store-State)
