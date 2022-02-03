@@ -15,6 +15,7 @@
 | id            | integer       | not null, primary key  | 
 | user_id       | integer       | not null, foreign key  | 
 | friend_id     | integer       | not null, foreign key  |
+| balance       | numeric(10,2) | not null, default=0 | 
 
 * `user_id` references `users` table
 * `friend_id` references `users` table
@@ -70,12 +71,7 @@
 * `recipient_id` references `users` table
 * `expense_id` references `expenses` table
 
-# BalanceBetweenFriends
-| Column Name   | Data Type     | Details |
-| ------------- | ------------- | ------------- |
-| user_id       | integer       | not null | 
-| friend_id     | integer       | not null | 
-| balance       | numeric(10,2) | not null, default=0 | 
+
 
 
 
