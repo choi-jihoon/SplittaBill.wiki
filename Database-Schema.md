@@ -1,4 +1,4 @@
-![db schema](https://cdn.discordapp.com/attachments/834283703039033359/938598673275838464/splittabilldbschema.JPG)
+![db schema](https://cdn.discordapp.com/attachments/834283703039033359/938855462844125234/unknown.png)
 
 # Users
 | Column Name   | Data Type     | Details |
