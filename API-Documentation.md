@@ -19,7 +19,6 @@ This web app uses the following API routes.
 ## Expenses
 * A logged in user may get, edit(make payments toward), and delete an expense.
   * `GET /api/users/:userId/expenses` OR `/api/expenses`
-  * `DELETE /api/expenses/:expenseId`
 
 ## Comments
 * A logged in user may get, add, edit, and delete comments on a bill.
