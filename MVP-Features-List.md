@@ -17,6 +17,7 @@
   * Settling up will update the bill/expense's balance
   * A fully paid bill will update the bill's status
 * User can remove (DELETE) their bills/expenses
+  * This will remove all expenses and transaction records related to the bill
 
 ## 4. Comments
 * User can add (CREATE) comments on individual bills/expenses
