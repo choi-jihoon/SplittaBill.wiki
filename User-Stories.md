@@ -55,11 +55,11 @@
   * If all bills/expenses have been settled up, then I want to see a message telling me that all bills/expenses have been settled up
 
 * As a logged in user, I want to see an add a bill/expense button
-  * Upon clicking the button, I want to see a form to enter my friends' email(s), description for the bill, amount of the bill, and date deadline along with a cancel and 'Divvy Up' button.
+  * Upon clicking the button, I want to see a form to enter my friends' username(s), description for the bill, amount of the bill, and date deadline along with a cancel and 'Divvy Up' button.
   * Upon submission, I should be able to see the new bill/expense on my Bills/Expenses tab and on the corresponding friend(s) in the Friends tab
     * So that I can split my bills with my friends and see how much we owe each other
 
-* As a logged in user, upon clicking on an expense, I want to see the details on that expense along with an edit expense button
+* As a logged in user, upon clicking on an bill, I want to see the details on that bill along with an edit bill button
   * Upon clicking on the edit expense button, I want to see a prepopulated form with the friend(s) and expense information (description, amount, deadline) with a cancel and Divvy Up button
     * So that I can edit the bills/expense information that I've already made
 
@@ -76,12 +76,12 @@
 
 ### Comments
 
-* As a logged in user, when I click on an expense
-  * I want to see a list of all of the comments under the expense details.
-    * So that I can see a thread of comments regarding the expense
+* As a logged in user, when I click on an bill
+  * I want to see a list of all of the comments under the bill details.
+    * So that I can see a thread of comments regarding the bill
 
-* As a logged in user, when I click on an expense
-  * I want to see an add comment button and input field below the expense details and existing comments.
+* As a logged in user, when I click on an bill
+  * I want to see an add comment button and input field below the bill details and existing comments.
     * Upon filling out the comment and clicking the "add comment" button, I want to see my comment populate at the bottom of the comment thread.
        * So that I can add my own comment to the thread.
 
