@@ -27,7 +27,7 @@
 ### `/friends/:friendId`
 * List of expenses related to specific friend (navigate by clicking on friend from /friends)
 
-### `/bills-and-expenses`
+### `/bills`
 * List of bills/expenses related to session user
   * Clicking on a bill/expense will open up details about bill/expense, including comments
 
