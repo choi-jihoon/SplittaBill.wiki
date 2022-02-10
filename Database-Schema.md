@@ -1,4 +1,4 @@
-![db schema](https://cdn.discordapp.com/attachments/834283703039033359/938855462844125234/unknown.png)
+![db schema](https://cdn.discordapp.com/attachments/834283703039033359/941445099097817158/splittabilldbschema.JPG)
 
 # Users
 | Column Name   | Data Type     | Details |
@@ -7,7 +7,7 @@
 | email         | string        | not null, unique  | 
 | username      | string(50)    | not null, unique  |
 | hashedPassword | string       | not null  |
-| created_at	| datetime	| not null  |
+| image     	| string	|   |
 
 # Friends
 | Column Name   | Data Type     | Details |
@@ -41,7 +41,6 @@
 | initial_charge | numeric(10,2) | not null  | 
 | amount_due    | numeric(10,2)  | not null  |
 | settled       | boolean       | default=False  |
-| created_at	| datetime	| not null  |
 
 * `payer_id` references `users` table
 * `bill_id` references `bills` table
