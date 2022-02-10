@@ -1,35 +1,29 @@
 # User-facing routes
 
-### `/`
+### `/` if user session does not exist
 
 * Splash page for logged out user
 * Displays log in and sign up buttons
-* Redirect to `/dashboard` if user session exists
 
 
-### `/dashboard`
+### `/` if user session exists
 
-* Redirect to `/` if user session does not exist
 * Left sidebar with
   * Logout button
   * User info
     * Current balance
   * Add Friend
+  * Create a Bill
 * Navigation top/center for different tabs
-  * Transaction history, friends, bills/expenses
+  * Bills/Expenses, Friends, Transaction History
+* Default Tab: Bills/Expenses
+  * Clicking on a bill/expense will open up details about bill/expense, including comments
 
 ### `/transaction-history`
 * List of transaction records related to session user's bills/expenses
 
 ### `/friends`
 * List of friends and balances
-
-### `/friends/:friendId`
-* List of expenses related to specific friend (navigate by clicking on friend from /friends)
-
-### `/bills`
-* List of bills/expenses related to session user
-  * Clicking on a bill/expense will open up details about bill/expense, including comments
 
 
 
